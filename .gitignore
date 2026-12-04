@@ -1,0 +1,31 @@
+# Gradle
+.gradle/
+build/
+app/build/
+gradle-app.setting
+
+# Local configuration
+local.properties
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+.DS_Store
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Keystores (never commit signing material)
+*.jks
+*.keystore
+
+# Logs
+*.log
+
+# Generated backup files created by the app itself during local testing
+backup_*.zip
+
+# Output of build_apk.py (downloaded Gradle/Android SDK tooling and built APKs)
+dist/
+*.part
+__pycache__/
